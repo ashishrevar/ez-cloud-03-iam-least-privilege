@@ -1,0 +1,13 @@
+{
+  "role": "report-exporter",
+  "needs": [
+    "read objects only from arn:aws:s3:::training-reports/*",
+    "write audit events only to arn:aws:logs:ap-south-1:111122223333:log-group:/training/report-exporter:*"
+  ],
+  "forbidden": [
+    "identity administration",
+    "key management",
+    "network administration",
+    "NotAction wildcards"
+  ]
+}
